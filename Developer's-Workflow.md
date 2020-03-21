@@ -2,7 +2,7 @@
 1. Create a list of specifications. [Here is an example.](https://github.com/cynerge/conventions/issues/11)
 1. Ask another developer to review and approve the specs.
 1. Get wireframes / mockups if they exist.
-1. If you are a frontend developer working on a feature that requires backend work, create a data contract like [this example.](https://github.com/cynerge/conventions/wiki/Data-Contract---Cars-example)
+1. If you are a frontend developer working on a feature that requires backend work, create a data contract like [this example.](https://github.com/cynerge/conventions/wiki/Data-Contract---Cars)
 
 ### After you write the code
 
