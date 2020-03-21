@@ -7,7 +7,7 @@
 ### After you write the code
 
 1. Verify every specification was met and check off their respective checkbox.
-1. QA your own work. You should be confident you aren't creating any regression issues or new bugs before asking someone else to take a look at it.
+1. QA your own work. You should be confident you aren't creating any regression issues or introducing any new bugs before asking someone else to take a look at it.
 1. If there was a wireframe or mockup make sure everything looks good and meets any design specs.
 2. Ask for a code review.
 
