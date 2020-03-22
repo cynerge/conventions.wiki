@@ -1,1 +1,1 @@
-This is a place for all our documentation regarding standards, conventions, best practices, etc.
+This will serve as a collection of documents regarding standards, conventions, best practices, style guides, etc. for developers and engineers in general.
