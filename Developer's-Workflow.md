@@ -3,6 +3,9 @@ All [issues](https://github.com/cynerge/conventions/issues) that fall under a de
 1. Create a **list of specifications**. [Here is an example.](https://github.com/cynerge/conventions/issues/11)
 1. Ask another developer to review and approve the specs.
 
+***
+
+
 ### Data Contracts
 How can a frontend developer know if the table they built looks correct if there is no data coming from the backend yet? Will there be empty rows, or no rows? To avoid this common bottleneck the frontend and backend developer can settle on how the data will look ahead of time by negotiating a data contract like in [this example for a table of cars.](https://github.com/cynerge/conventions/wiki/Data-Contract---Cars)
 
