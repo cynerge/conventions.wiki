@@ -17,7 +17,7 @@ The key here is that the frontend developer should dictate the structure of the 
 
 ***
 
-### Development
+### Coding Guidelines
 Follow these guidelines while working on an issue:
 1. Write code to meet the specifications of the issue - nothing more, nothing less.
 1. Adhere to any design requirements (wireframes or mockups).
