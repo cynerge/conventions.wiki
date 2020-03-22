@@ -1,4 +1,5 @@
-### Before you write any code
+### Specs
+All [issues](https://github.com/cynerge/conventions/issues) that fall under a developer's domain (features
 1. Create a list of specifications. [Here is an example.](https://github.com/cynerge/conventions/issues/11)
 1. Ask another developer to review and approve the specs.
 1. Get wireframes / mockups if they exist.
