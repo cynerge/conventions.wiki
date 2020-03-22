@@ -1,0 +1,1 @@
+This will be the coding style guide for JavaScript. It will consist of all established conventions and rules for how we write our JavaScript code, and can be used as an authoritative source to reference in code reviews.
