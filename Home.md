@@ -1,1 +1,1 @@
-Welcome to the conventions wiki!
+This is a place for all our documentation regarding standards, conventions, best practices, etc.
