@@ -1,1 +1,1 @@
-This will serve as a collection of documents regarding standards, conventions, best practices, style guides for Cynerge engineers.
+This will serve as a collection of documents regarding standards, coding style, conventions, and best practices for all Cynerge engineers.
