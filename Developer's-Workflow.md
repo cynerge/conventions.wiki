@@ -8,7 +8,7 @@ All [issues](https://github.com/cynerge/conventions/issues) that fall under a de
 ***
 
 ### Development
-All developers must follow these guidelines while working on an issue:
+Follow these guidelines while working on an issue:
 1. Write code to meet the specifications of the issue - nothing more, nothing less.
 1. Adhere to any design requirements (wireframes or mockups).
 1. **QA your own work**: Run through the entire feature several times and make sure it's working perfectly.
