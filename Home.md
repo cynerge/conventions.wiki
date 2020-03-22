@@ -1,1 +1,1 @@
-This will serve as a collection of documents regarding standards, conventions, best practices, style guides, etc. for developers and engineers in general.
+This will serve as a collection of documents regarding standards, conventions, best practices, style guides for Cynerge engineers.
