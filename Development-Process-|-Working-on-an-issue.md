@@ -13,7 +13,7 @@ How can a frontend developer know if the table they built looks correct if there
 
 To avoid this common bottleneck, the frontend and backend developers can settle on how the data will look ahead of time by negotiating a data contract like in [this example for a table of cars.](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars)
 
-The key here is that the frontend developer should dictate the structure of the data object - no other data should be coming from the backend except for what is necessary to make the frontend work, and that is for the frontend developer to determine.
+The frontend devs should know what data they need in order to make the UI work, and the backend devs should know how to give them that data in a way that's easy to consume. The goal here is to work together to come up with the cleanest and most minimal response object possible.
 
 ***
 
