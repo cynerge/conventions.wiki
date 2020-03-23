@@ -21,7 +21,7 @@ The frontend devs should know what data they need in order to make the UI work, 
 Follow these guidelines while working on an issue:
 1. Write code to meet the specifications of the issue - nothing more, nothing less.
 1. Adhere to any design requirements (wireframes or mockups).
-1. **QA your own work**: Run through using the feature from start to finish and to make everything in the app is working as expected -- no new bugs are introduced and no errors in the console.
+1. **QA your own work**: Run through using the feature from start to finish and make everything in the app is working as expected -- no new bugs are introduced and no errors in the console.
 1. Perform basic **regression testing**: ensure no other areas of the application have been effected by your code changes.
 1. **Review your own code**: Make sure your code is up to snuff before asking another developer to spend their time on it.
 
