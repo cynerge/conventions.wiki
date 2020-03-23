@@ -30,8 +30,6 @@ cars: [{
 }]
 ```
 
-***
-
 **GET** /car/:id
 ```javascript
 car: {
@@ -42,8 +40,6 @@ car: {
   year: 1988
 }
 ```
-
-***
 
 **DELETE** /car/:id
 ```javascript> 
