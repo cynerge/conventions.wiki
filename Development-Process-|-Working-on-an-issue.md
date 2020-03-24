@@ -7,9 +7,9 @@ All [issues](https://github.com/cynerge/conventions/issues) that fall under a de
 
 
 ### Data Contracts
-[Data contracts](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars) capture pertinent information such as the URL, request type, and JSON response for the API endpoints. The contract enforces documentation and creation of APIs that separate the backend from full-stack code. By building a data contract upfront, we’re able to align data types to user stories, identify API design issues early in the development lifecycle, and ensure the UX design aligns with the app’s functionality.
+Data contracts such as [this example for **`/cars`**](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars) capture pertinent information such as the URL, request type, and the JSON response for the API endpoints.
 
- 
+By building a data contract upfront, we’re able to align data types to user stories, identify API design issues early in the development lifecycle, and ensure the design and implementation aligns with the app’s functionality.
 
 ***
 
