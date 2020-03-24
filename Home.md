@@ -1,4 +1,4 @@
-This wiki will serve as living documentation of the best practices, conventions, standards and guides to ensure that Cynerge engineering is delivering high quality code.
+This wiki will serve as living documentation of the best practices, conventions, standards and guides that Cynerge engineering is delivering high quality code.
 
 A good place to start for most developers would be [the Development Process page](https://github.com/cynerge/conventions/wiki/Development-Process-%7C-Working-on-an-issue) which explains the general path to follow while working through an issue.
 
