@@ -1,19 +1,15 @@
 ### Specifications
 All [issues](https://github.com/cynerge/conventions/issues) that fall under a developer's domain (features and bugs) are required to have peer-reviewed specifications before any code is written.
-1. Create a **list of specifications**. [Here is an example.](https://github.com/cynerge/conventions/issues/11)
+1. Create a [**list of specifications.**](https://github.com/cynerge/conventions/issues/11)
 1. Ask another developer to review and approve the specs.
-
+1. If the feature requires both frontend and backend work, create a data contract.
 ***
 
 
 ### Data Contracts
-Data Contracts are necessary documents for any feature that requires both front and back end development.
+[**Data contracts**](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars) capture pertinent information such as the URL, request type, and JSON response for the API endpoints. The contract enforces documentation and creation of APIs that separate the backend from full-stack code. By building a data contract upfront, we’re able to align data types to user stories, identify API design issues early in the development lifecycle, and ensure the UX design aligns with the app’s functionality.
 
-How can a frontend developer know if the table they built looks correct if there is no data coming from the backend yet? Will there be empty rows, or no rows?
-
-To avoid this common bottleneck, the frontend and backend developers can settle on how the data will look ahead of time by negotiating a data contract like in [this example for a table of cars.](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars)
-
-The frontend devs should know what data they need in order to make the UI work, and the backend devs should know how to give them that data in a way that's easy to consume. The goal here is to work together to come up with the cleanest and most minimal response object possible.
+ 
 
 ***
 
