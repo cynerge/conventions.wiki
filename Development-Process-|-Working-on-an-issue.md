@@ -2,7 +2,7 @@
 All [issues](https://github.com/cynerge/conventions/issues) that fall under a developer's domain (features and bugs) are required to have peer-reviewed specifications before any code is written.
 1. Create a [**list of specifications.**](https://github.com/cynerge/conventions/issues/11)
 1. Ask another developer to review and approve the specs.
-1. If the feature requires both frontend and backend work, create a data contract.
+1. If the issue requires both frontend and backend work, create a data contract.
 ***
 
 
