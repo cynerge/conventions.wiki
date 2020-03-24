@@ -4,4 +4,4 @@ This will serve as a collection of documents regarding standards, coding style, 
 
 ### Code Standards
 
-[code standards](https://github.com/cynerge/conventions/wiki/Code-Style-Guide:-Javascript)
+[These are our established conventions, style guides, and best practices for how we write code. They can be used as a reference point while writing code and in the code review process by reviewers.](https://github.com/cynerge/conventions/wiki/Code-Style-Guide:-Javascript)
