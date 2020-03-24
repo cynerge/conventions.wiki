@@ -1,13 +1,13 @@
 ### Specifications
 All [issues](https://github.com/cynerge/conventions/issues) that fall under a developer's domain (features and bugs) are required to have peer-reviewed specifications before any code is written.
-1. Create a [**list of specifications.**](https://github.com/cynerge/conventions/issues/11)
+1. Create a [list of specifications.](https://github.com/cynerge/conventions/issues/11)
 1. Ask another developer to review and approve the specs.
 1. If the issue requires both frontend and backend work, create a data contract.
 ***
 
 
 ### Data Contracts
-[**Data contracts**](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars) capture pertinent information such as the URL, request type, and JSON response for the API endpoints. The contract enforces documentation and creation of APIs that separate the backend from full-stack code. By building a data contract upfront, we’re able to align data types to user stories, identify API design issues early in the development lifecycle, and ensure the UX design aligns with the app’s functionality.
+[Data contracts](https://github.com/cynerge/conventions/wiki/Data-Contract:-cars) capture pertinent information such as the URL, request type, and JSON response for the API endpoints. The contract enforces documentation and creation of APIs that separate the backend from full-stack code. By building a data contract upfront, we’re able to align data types to user stories, identify API design issues early in the development lifecycle, and ensure the UX design aligns with the app’s functionality.
 
  
 
