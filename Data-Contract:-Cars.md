@@ -1,6 +1,6 @@
 ## Resource
 **car**
-> ```
+> ```javascript
 > {
 >     "make": {
 >         "type": "string"
