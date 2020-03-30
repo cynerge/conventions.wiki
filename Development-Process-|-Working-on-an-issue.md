@@ -16,9 +16,9 @@ By building a data contract upfront, we’re able to align data types to user st
 ### Coding Guidelines
 Follow these guidelines while working on an issue:
 1. The primary objective is to "check all the boxes" -- implement code that meets the list of specifications in the issue.
-1. Always keep in mind what work you committed to taking on for a sprint and if you ever get blocked or "stuck" communicate that to your team.
+1. Always keep in mind what work you committed to taking on for a sprint, and if you ever get blocked or "stuck" communicate that to your team immediately.
 1. Adhere to any design requirements (wireframes or mockups).
-1. **QA your own work**: Run through using the feature from start to finish and make everything in the app is working as expected -- no new bugs are introduced and no errors in the console.
+1. **QA your own work**: Run through using the feature from start to finish and make sure everything in the app is working as expected -- no new bugs are introduced and no errors in the console.
 1. Perform basic **regression testing**: ensure no other areas of the application have been effected by your code changes.
 1. **Review your own code**: Make sure your code is up to snuff before asking another developer to spend their time on it.
 1. Stay within the scope of the issue. Pull requests should contain only the necessary changes required to meet the specifications. **No scope creep!**
